@@ -1,0 +1,3 @@
+* CorrelationFramework.py: Computes the correlation of each bacteria and then draws the figures that use the correlation. Used in the MIPMLP-website.
+* correlation_evaluation.py: The function that actually computes the correlation between each bacteria and the tags that is given.
+* taxtreeCreate.py: Creates the phylogenetic tree of the bacteria given, and attaches to each node a correlation value that is the average of itself and it's sons.
